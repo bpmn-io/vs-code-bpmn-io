@@ -23,6 +23,9 @@ jobs:
   publish:
     needs: release-please
     if: ${{ needs.release-please.outputs.release_created }}
+    permissions:
+      contents: read
+      id-token: write
 
     runs-on: ubuntu-latest
     steps:
