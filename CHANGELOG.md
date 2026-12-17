@@ -6,6 +6,13 @@ All notable changes to the [bpmn.io vs-code extension](https://github.com/bpmn-i
 
 ___Note:__ Yet to be released changes appear here._
 
+## [0.23.1](https://github.com/bpmn-io/vs-code-bpmn-io/compare/v0.23.0...v0.23.1) (2026-12-17)
+
+
+### Dependency Updates
+
+* update dependency @vscode/codicons to ^0.0.45 ([b2dfbb1](https://github.com/bpmn-io/vs-code-bpmn-io/commit/b2dfbb1e7671eaf379f039119d9452440753066d))
+
 ## [0.23.0](https://github.com/bpmn-io/vs-code-bpmn-io/compare/v0.22.2...v0.23.0) (2026-10-03)
 
 
