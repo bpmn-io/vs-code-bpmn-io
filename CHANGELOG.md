@@ -6,6 +6,13 @@ All notable changes to the [bpmn.io vs-code extension](https://github.com/bpmn-i
 
 ___Note:__ Yet to be released changes appear here._
 
+## [0.23.2](https://github.com/bpmn-io/vs-code-bpmn-io/compare/v0.23.1...v0.23.2) (2026-12-17)
+
+
+### CI
+
+* publish with OIDC ([a4a2902](https://github.com/bpmn-io/vs-code-bpmn-io/commit/a4a2902e2b09cfac38c31efad8484940ccd5e248))
+
 ## [0.23.1](https://github.com/bpmn-io/vs-code-bpmn-io/compare/v0.23.0...v0.23.1) (2026-12-17)
 
 
