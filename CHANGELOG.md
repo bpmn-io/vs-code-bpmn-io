@@ -6,6 +6,13 @@ All notable changes to the [bpmn.io vs-code extension](https://github.com/bpmn-i
 
 ___Note:__ Yet to be released changes appear here._
 
+## [0.23.3](https://github.com/bpmn-io/vs-code-bpmn-io/compare/v0.23.2...v0.23.3) (2026-12-17)
+
+
+### Chores
+
+* update `@vscode/vsce` to `v4.1.1` ([9b859ba](https://github.com/bpmn-io/vs-code-bpmn-io/commit/9b859baee5eed906d3c9d274b05f1bb2891fe4fc))
+
 ## [0.23.2](https://github.com/bpmn-io/vs-code-bpmn-io/compare/v0.23.1...v0.23.2) (2026-12-17)
 
 
